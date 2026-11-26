@@ -1,0 +1,36 @@
+{"ts":"2026-11-19T10:42:56.732","level":"INFO","msg":""configuration loaded from config\\engine_bench.json""}
+{"ts":"2026-11-19T10:42:56.856","level":"INFO","msg":""loaded script 'handler' from E:/aiwork/production_engine/scripts\\business_logic.py""}
+{"ts":"2026-11-19T10:42:56.893","level":"INFO","msg":""loaded script: E:/aiwork/production_engine/scripts\\business_logic.py""}
+{"ts":"2026-11-19T10:42:56.905","level":"INFO","msg":""loaded 1 script(s)""}
+{"ts":"2026-11-19T10:42:56.908","level":"INFO","msg":""health checker started""}
+{"ts":"2026-11-19T10:42:56.909","level":"INFO","msg":""server listening on 127.0.0.1:8098""}
+{"ts":"2026-11-19T10:42:56.910","level":"INFO","msg":""engine started on 127.0.0.1:8098""}
+{"ts":"2026-11-19T10:42:56.911","level":"INFO","msg":""endpoints: /health /ready /metrics /stats""}
+{"ts":"2026-11-19T10:43:03.163","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.163","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.163","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.164","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.164","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.165","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.165","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.166","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.167","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.167","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.168","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.168","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.169","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.171","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.171","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.172","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.173","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.174","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.175","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.175","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.176","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.176","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.177","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.179","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.180","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.181","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.184","level":"WARN","msg":""script handler failed: ""}
+{"ts":"2026-11-19T10:43:03.197","level":"WARN","msg":""script handler failed: ""}

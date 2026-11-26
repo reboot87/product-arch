@@ -1,0 +1,27 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "max_connections": 10000,
+    "thread_pool_size": 16,
+    "request_timeout_ms": 30000,
+    "queue_capacity": 8192,
+    "script_directory": "E:/aiwork/production_engine/scripts"
+  },
+  "security": {
+    "enable_auth": false,
+    "api_key": "",
+    "jwt_secret": "",
+    "rate_limit_per_second": 1000000,
+    "rate_limit_burst": 1000000
+  },
+  "resilience": {
+    "circuit_failure_threshold": 50,
+    "circuit_success_threshold": 2,
+    "circuit_open_ms": 30000
+  },
+  "observability": {
+    "log_level": "info",
+    "metrics_enabled": true
+  }
+}

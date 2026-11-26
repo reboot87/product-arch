@@ -1,0 +1,46 @@
+==============================================
+ Production Engine - self test
+==============================================
+[ RUN  ] crypto
+[  OK  ] crypto
+[ RUN  ] json
+[  OK  ] json
+[ RUN  ] http_parser
+[  OK  ] http_parser
+[ RUN  ] thread_pool
+{"ts":"2026-11-16T09:52:52.648","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.652","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.653","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.654","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.654","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.655","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.656","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.656","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.657","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-16T09:52:52.658","level":"ERROR","msg":""task threw std::exception: boom""}
+[  OK  ] thread_pool
+[ RUN  ] rate_limiter
+[  OK  ] rate_limiter
+[ RUN  ] circuit_breaker
+[  OK  ] circuit_breaker
+[ RUN  ] input_validator
+[  OK  ] input_validator
+[ RUN  ] health_checker
+[  OK  ] health_checker
+[ RUN  ] config
+[  OK  ] config
+[ RUN  ] metrics
+[  OK  ] metrics
+[ RUN  ] authenticator
+[  OK  ] authenticator
+[ RUN  ] end_to_end
+{"ts":"2026-11-16T09:52:53.621","level":"INFO","msg":""health checker started""}
+{"ts":"2026-11-16T09:52:53.626","level":"INFO","msg":""server listening on 127.0.0.1:47861""}
+    sequential: 50 ok, 0 bad
+    server stats: accepted=378 served=210 handlers=378 write_failures=0 rejected=0 active=0 queue=0 circuit=closed
+    concurrent load: 154 ok, 166 shed (503/429), 0 failed
+{"ts":"2026-11-16T09:52:53.840","level":"INFO","msg":""health checker stopped""}
+{"ts":"2026-11-16T09:52:53.846","level":"INFO","msg":""server stopped""}
+[  OK  ] end_to_end
+----------------------------------------------
+checks: 396, failures: 0

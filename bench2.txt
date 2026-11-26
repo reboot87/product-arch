@@ -1,0 +1,9 @@
+{"ts":"2026-11-19T09:45:10.363","level":"INFO","msg":""configuration loaded from config\\engine_bench.json""}
+{"ts":"2026-11-19T09:45:10.457","level":"INFO","msg":""loaded script 'handler' from E:/aiwork/production_engine/scripts\\business_logic.py""}
+{"ts":"2026-11-19T09:45:10.459","level":"INFO","msg":""loaded script: E:/aiwork/production_engine/scripts\\business_logic.py""}
+{"ts":"2026-11-19T09:45:10.461","level":"INFO","msg":""loaded 1 script(s)""}
+{"ts":"2026-11-19T09:45:10.465","level":"INFO","msg":""health checker started""}
+{"ts":"2026-11-19T09:45:10.466","level":"INFO","msg":""server listening on 127.0.0.1:8080""}
+{"ts":"2026-11-19T09:45:10.468","level":"INFO","msg":""engine started on 127.0.0.1:8080""}
+{"ts":"2026-11-19T09:45:10.469","level":"INFO","msg":""endpoints: /health /ready /metrics /stats""}
+{"ts":"2026-11-19T09:45:16.904","level":"WARN","msg":""script handler failed: ""}

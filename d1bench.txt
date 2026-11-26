@@ -1,0 +1,11 @@
+Production Engine concurrency benchmark
+port=18101 threads=32 reqs/thread=150 total=4800
+(server gauges sampled live from /debug/vars - the same
+ counters rendered by /debug/dashboard)
+
+endpoint         avg us   p50 us   p95 us   p99 us       qps     2xx    shed    fail   srv infl
+------------------------------------------------------------------------------------------------
+/health         6903.35  5947.70 14989.40 19753.50   4281.74    4732       0      68        4/5
+/api/hello     10612.84  9825.50 18129.80 24067.10   2916.80    4792       0       8       16/14
+
+FAIL: transport failures observed

@@ -1,0 +1,49 @@
+==============================================
+ Production Engine - self test
+==============================================
+[ RUN  ] crypto
+[  OK  ] crypto
+[ RUN  ] json
+[  OK  ] json
+[ RUN  ] http_parser
+[  OK  ] http_parser
+[ RUN  ] thread_pool
+{"ts":"2026-11-18T19:32:31.025","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.035","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.036","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.037","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.038","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.039","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.040","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.041","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.041","level":"ERROR","msg":""task threw std::exception: boom""}
+{"ts":"2026-11-18T19:32:31.041","level":"ERROR","msg":""task threw std::exception: boom""}
+[  OK  ] thread_pool
+[ RUN  ] rate_limiter
+[  OK  ] rate_limiter
+[ RUN  ] circuit_breaker
+[  OK  ] circuit_breaker
+[ RUN  ] input_validator
+[  OK  ] input_validator
+[ RUN  ] health_checker
+[  OK  ] health_checker
+[ RUN  ] config
+[  OK  ] config
+[ RUN  ] metrics
+[  OK  ] metrics
+[ RUN  ] authenticator
+[  OK  ] authenticator
+[ RUN  ] script_engine
+[  OK  ] script_engine
+[ RUN  ] end_to_end
+{"ts":"2026-11-18T19:32:32.471","level":"INFO","msg":""no scripts found in scripts""}
+{"ts":"2026-11-18T19:32:32.509","level":"INFO","msg":""health checker started""}
+{"ts":"2026-11-18T19:32:32.523","level":"INFO","msg":""server listening on 127.0.0.1:18754""}
+    sequential: 50 ok, 0 bad
+    server stats: accepted=381 served=241 handlers=381 write_failures=0 rejected=0 active=0 queue=0 circuit=closed
+    concurrent load: 182 ok, 138 shed (503/429), 0 failed
+{"ts":"2026-11-18T19:32:32.973","level":"INFO","msg":""health checker stopped""}
+{"ts":"2026-11-18T19:32:33.013","level":"INFO","msg":""server stopped""}
+[  OK  ] end_to_end
+----------------------------------------------
+checks: 410, failures: 0

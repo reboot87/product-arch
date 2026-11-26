@@ -1,0 +1,50 @@
+﻿E:\aiwork\production_engine\include\engine/http_parser.h(11): error C2011: “engine::HttpRequest”:“struct”类型重定义
+E:\aiwork\production_engine\include\engine/http_parser.h(21): error C2011: “engine::HttpResponse”:“struct”类型重定义
+E:\aiwork\production_engine\src\core\connection_pool.cpp(53): error C2664: “std::lock_guard<std::mutex>::lock_guard(const std::lock_guard<std::mutex> &)”: 无法将参数 1 从“const std::mutex”转换为“_Mutex &”
+E:\aiwork\production_engine\src\core\server.cpp(223): error C2027: 使用了未定义类型“engine::Connection”
+E:\aiwork\production_engine\src\core\server.cpp(223): error C2039: “read”: 不是“std::shared_ptr<engine::Connection>”的成员
+E:\aiwork\production_engine\src\core\server.cpp(229): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(229): error C2079: “request”使用未定义的 struct“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(233): error C2664: “bool engine::Server::validateRequest(const engine::HttpRequest &)”: 无法将参数 1 从“int”转换为“const engine::HttpRequest &”
+E:\aiwork\production_engine\src\core\server.cpp(234): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(239): error C2664: “std::string engine::HttpParser::buildResponse(const engine::HttpResponse &)”: 无法将参数 1 从“int”转换为“const engine::HttpResponse &”
+E:\aiwork\production_engine\src\core\server.cpp(240): error C2027: 使用了未定义类型“engine::Connection”
+E:\aiwork\production_engine\src\core\server.cpp(240): error C2039: “write”: 不是“std::shared_ptr<engine::Connection>”的成员
+E:\aiwork\production_engine\src\core\server.cpp(244): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(249): error C2664: “std::string engine::HttpParser::buildResponse(const engine::HttpResponse &)”: 无法将参数 1 从“int”转换为“const engine::HttpResponse &”
+E:\aiwork\production_engine\src\core\server.cpp(250): error C2027: 使用了未定义类型“engine::Connection”
+E:\aiwork\production_engine\src\core\server.cpp(250): error C2039: “write”: 不是“std::shared_ptr<engine::Connection>”的成员
+E:\aiwork\production_engine\src\core\server.cpp(253): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(253): error C2664: “engine::HttpResponse engine::Server::processRequest(const engine::HttpRequest &)”: 无法将参数 1 从“int”转换为“const engine::HttpRequest &”
+E:\aiwork\production_engine\src\core\server.cpp(256): error C2664: “std::string engine::HttpParser::buildResponse(const engine::HttpResponse &)”: 无法将参数 1 从“int”转换为“const engine::HttpResponse &”
+E:\aiwork\production_engine\src\core\server.cpp(257): error C2027: 使用了未定义类型“engine::Connection”
+E:\aiwork\production_engine\src\core\server.cpp(257): error C2039: “write”: 不是“std::shared_ptr<engine::Connection>”的成员
+E:\aiwork\production_engine\src\core\server.cpp(260): error C2660: “engine::Metrics::recordRequest”: 函数不接受 1 个参数
+E:\aiwork\production_engine\src\core\server.cpp(269): error C2027: 使用了未定义类型“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(271): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(272): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(278): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(279): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(289): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(290): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(291): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\core\server.cpp(295): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\core\server.cpp(302): error C2079: “response”使用未定义的 struct“engine::HttpResponse”
+E:\aiwork\production_engine\src\main.cpp(20): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(20): error C3861: “info”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(33): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(33): error C3861: “error”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(44): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(44): error C3861: “error”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(51): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(51): error C3861: “info”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(52): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(52): error C3861: “info”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(53): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(53): error C3861: “info”: 找不到标识符
+E:\aiwork\production_engine\src\main.cpp(68): error C2653: “Logger”: 不是类或命名空间名称
+E:\aiwork\production_engine\src\main.cpp(68): error C3861: “error”: 找不到标识符
+E:\aiwork\production_engine\src\security\input_validator.cpp(12): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\security\input_validator.cpp(18): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\security\input_validator.cpp(19): error C2027: 使用了未定义类型“engine::HttpRequest”
+E:\aiwork\production_engine\src\security\input_validator.cpp(20): error C2027: 使用了未定义类型“engine::HttpRequest”
