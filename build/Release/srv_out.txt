@@ -1,6 +1,0 @@
-{"ts":"2026-11-16T09:54:00.359","level":"INFO","msg":""configuration loaded from ..\\..\\config\\engine_config.json""}
-{"ts":"2026-11-16T09:54:00.367","level":"INFO","msg":""no scripts found in scripts""}
-{"ts":"2026-11-16T09:54:00.370","level":"INFO","msg":""health checker started""}
-{"ts":"2026-11-16T09:54:00.372","level":"INFO","msg":""server listening on 0.0.0.0:18099""}
-{"ts":"2026-11-16T09:54:00.373","level":"INFO","msg":""engine started on 0.0.0.0:18099""}
-{"ts":"2026-11-16T09:54:00.374","level":"INFO","msg":""endpoints: /health /ready /metrics /stats""}

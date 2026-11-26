@@ -1,6 +1,0 @@
-{"ts":"2026-11-19T10:51:56.630","level":"INFO","msg":""configuration loaded from config\\engine_bench.json""}
-{"ts":"2026-11-19T10:51:56.709","level":"INFO","msg":""loaded script 'handler' from E:/aiwork/production_engine/scripts\\business_logic.py""}
-{"ts":"2026-11-19T10:51:56.710","level":"INFO","msg":""loaded script: E:/aiwork/production_engine/scripts\\business_logic.py""}
-{"ts":"2026-11-19T10:51:56.711","level":"INFO","msg":""loaded 1 script(s)""}
-{"ts":"2026-11-19T10:51:56.713","level":"ERROR","msg":""bind() failed on port 8099: 10013""}
-{"ts":"2026-11-19T10:51:56.713","level":"ERROR","msg":""failed to start server""}

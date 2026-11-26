@@ -1,0 +1,11 @@
+﻿build/
+*.exe
+*.obj
+*.tlog
+*.lastbuildstate
+*.vcxproj
+*.vcxproj.filters
+*.sln
+*.txt
+*.log
+shots/
