@@ -1,6 +1,9 @@
 ﻿build/
+bin/
+obj/
 *.exe
 *.obj
+*.pdb
 *.tlog
 *.lastbuildstate
 *.vcxproj
