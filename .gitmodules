@@ -1,0 +1,4 @@
+[submodule ".opencode/skills/cpp-enterprise"]
+	path = .opencode/skills/cpp-enterprise
+	url = https://github.com/reboot87/cpp-enterprise.git
+	branch = main

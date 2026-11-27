@@ -1,0 +1,37 @@
+name: cpp-standards
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  standards:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      # 检查器在 submodule 里,必须递归 checkout。
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Checker self-test (Linux)
+        if: runner.os == 'Linux'
+        run: sh .opencode/skills/cpp-enterprise/assets/selftest-check-platform.sh
+
+      - name: Checker self-test (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./.opencode/skills/cpp-enterprise/assets/selftest-check-platform.ps1
+
+      # 存量债务未清零前只报告;清零后去掉 REPORT_ONLY / -ReportOnly 变成门禁。
+      - name: Platform rules (Linux)
+        if: runner.os == 'Linux'
+        run: REPORT_ONLY=1 sh .opencode/skills/cpp-enterprise/assets/check-platform.sh .
+
+      - name: Platform rules (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./.opencode/skills/cpp-enterprise/assets/check-platform.ps1 -ReportOnly
